@@ -1,0 +1,102 @@
+:root {
+    --main-color: #1f4e79;
+    --light-color: #e8f4fb;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: var(--light-color);
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background: var(--main-color);
+    color: white;
+    padding: 15px 20px;
+}
+
+nav {
+    display: flex;          /* меню в ряд */
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;        /* картинка не виходить за екран */
+    height: auto;
+}
+figure {
+    margin: 0 0 20px 0;
+}
+figcaption {
+    font-style: italic;
+    color: #555;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery figure {
+    flex: 1 1 250px;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: var(--main-color);
+    color: white;
+}
+
+input, textarea {
+    width: 100%;
+    max-width: 400px;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+button {
+    background: var(--main-color);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+footer {
+    background: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+/* Адаптивність: на вузьких екранах меню стає колонкою */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
